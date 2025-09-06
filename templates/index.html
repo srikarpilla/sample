@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Iris Flower Prediction</title>
+</head>
+<body>
+    <h2>Iris Species Prediction</h2>
+    <form method="post">
+        <label>Feature 1 (sepal length):</label><br>
+        <input type="text" name="feature1" required><br><br>
+        <label>Feature 2 (sepal width):</label><br>
+        <input type="text" name="feature2" required><br><br>
+        <label>Feature 3 (petal length):</label><br>
+        <input type="text" name="feature3" required><br><br>
+        <label>Feature 4 (petal width):</label><br>
+        <input type="text" name="feature4" required><br><br>
+        <input type="submit" value="Predict">
+    </form>
+
+    {% if prediction %}
+        <h3>Predicted Iris Species: {{ prediction }}</h3>
+    {% endif %}
+    {% if error %}
+        <h3 style="color:red;">Error: {{ error }}</h3>
+    {% endif %}
+</body>
+</html>
